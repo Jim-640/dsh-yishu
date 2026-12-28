@@ -1,0 +1,5 @@
+*.md text eol=lf
+*.cjs text eol=lf
+*.txt text eol=lf
+*.webp binary
+*.tgz binary
