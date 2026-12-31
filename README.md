@@ -6,22 +6,32 @@
 
 在输入框上养一只异鼠。你搜代码，它翻垃圾箱。你干完活，它端着红酒问你要不要喝点。
 
-**[下载异鼠桌宠 ZIP](https://github.com/Jim-640/dsh-yishu/releases/latest/download/dsh-yishu.zip)**　[查看发行版与校验值](https://github.com/Jim-640/dsh-yishu/releases/latest)　[给 AI 看的安装说明](./AI-INSTALL.md)
+**[下载异鼠桌宠 v0.3.0（ZIP）](https://github.com/Jim-640/dsh-yishu/releases/download/v0.3.0/dsh-yishu.zip)**　·　[更新公告与旧版升级方法](https://github.com/Jim-640/dsh-yishu/releases/tag/v0.3.0)　·　[一页升级指南（PDF）](https://github.com/Jim-640/dsh-yishu/releases/download/v0.3.0/dsh-yishu-v0.3.0-update-zh-CN.pdf)
 
-**v0.3.0** 修复 DSH 升级后提示插件版本过时、安装被拒或异鼠消失的问题。已安装 v0.2.0 或 v0.1.0 至 v0.1.2 的用户可以直接升级。无需先卸载，也不用开启版本豁免。
+## v0.3.0 已实测兼容 DSH NEXT 2.0.32-next
+
+2026 年 12 月 31 日在 Windows x64 上实测，DSH NEXT 从 2.0.24-next 升至当日最新版 [2.0.32-next](https://github.com/anywhere-labs/dsh-desktop/releases/tag/v2.0.32-next) 后，首次启动、刷新插件列表、退出并重启均未出现「版本过时」提示。异鼠组件显示「运行中」，点击异鼠可以打开「异鼠窝」。
+
+**还在用 v0.1.0、v0.1.1、v0.1.2 或 v0.2.0？** 直接按下方步骤升级即可，无需卸载或开启版本豁免。已经是 v0.3.0 且运行正常的用户无需重装。
 
 约 4.4 MB，内含 54 句台词和 2 段退出音效。桌宠只播放本地录音，不使用麦克风，不含变声器。
 
 ## 安装或升级
 
-1. 把最新版 `dsh-yishu.zip` 解压到新文件夹。确认里面有 `dsh-yishu-0.3.0.tgz`，保留它原样。
-2. 用 DSH NEXT 打开解压后的文件夹，把下面这段话发给能执行本机命令的 AI。
+1. 把 [`dsh-yishu.zip`](https://github.com/Jim-640/dsh-yishu/releases/download/v0.3.0/dsh-yishu.zip) 解压到新文件夹，保留里面的 `dsh-yishu-0.3.0.tgz` 原样。
+2. 在 DSH NEXT 里，把含有 `AI-INSTALL.md` 和 `install.cjs` 的文件夹选为工作区。将下面整段话复制到能执行本机命令的 DSH 对话里发送。
 
-   > 请阅读当前文件夹的 AI-INSTALL.md，核对脚本和校验值，帮我在当前 DSH NEXT 安装或升级异鼠桌宠到 v0.3.0 并验证。保留其他插件和会话，不要替我重启。
+   ```text
+   请阅读当前文件夹里的 AI-INSTALL.md，核对安装包和脚本的校验值。
+   确认当前 DSH NEXT 的 Profile，备份插件清单和锁文件。
+   帮我安装或升级异鼠桌宠到 v0.3.0，完成后验证并告诉我结果。
+   请保留其他插件和会话，不要替我重启。
+   ```
 
-3. 等 AI 报告 `VERIFIED`，手头任务完成后正常重启 DSH NEXT。在「插件 → 异鼠桌宠」确认版本为 0.3.0、插件已启用，再打开工作区的对话。
+3. 看到 `VERIFIED` 后，等当前任务完成，选择「应用 → 退出并重启」。
+4. 打开「插件 → 异鼠桌宠 → 版本信息」，确认版本为 `0.3.0`。在「设置」里确认组件是「运行中」且「在输入框显示」已开启，再回到工作区对话，点击异鼠打开「异鼠窝」。
 
-也可以自己装。在 DSH NEXT 内置终端进入解压目录，按 [安装说明](./AI-INSTALL.md) 依次检查、安装和验证。安装助手会打印目标 Profile，把插件包留在数据目录里，并备份当前插件清单和已有的锁文件。
+想手动安装？在 DSH NEXT 内置终端进入解压目录，按 [安装说明](./AI-INSTALL.md) 依次检查、安装和验证。安装助手会打印目标 Profile，把插件包留在数据目录里，并备份当前插件清单和已有的锁文件。
 
 ## 装好后试试
 
